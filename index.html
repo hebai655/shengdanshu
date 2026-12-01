@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no,email=no,address=no"><meta property="og:title" content="NOËL · 送你一棵星光圣诞树"><meta property="og:description" content="打开一份可以互动的圣诞祝福。"><meta name="theme-color" content="#07131c"><meta name="description" content="NOËL VII · 一份会发光的圣诞礼物。交互星尘、水晶圣诞树与冬夜冰湖。"><title>NOËL VII.7 · 一键赠送</title><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="format-detection" content="telephone=no,email=no,address=no"><meta property="og:title" content="NOËL · 送你一棵星光圣诞树"><meta property="og:description" content="打开一份可以互动的圣诞祝福。"><meta name="theme-color" content="#07131c"><meta name="description" content="NOËL VII · 一份会发光的圣诞礼物。交互星尘、水晶圣诞树与冬夜冰湖。"><title>NOËL V7.8.1 · 一键图片赠送</title><style>
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#03090f;color:#f6e8ce;font-family:system-ui,sans-serif}body{background:radial-gradient(ellipse at 61% 56%,#15352b 0%,#081b20 33%,#03090f 76%)}#gl,#cards{position:fixed;inset:0;width:100%;height:100%}#gl{touch-action:none;cursor:grab}#gl:active{cursor:grabbing}#cards{pointer-events:none}.frame{position:fixed;inset:16px;border:1px solid #e7c78a32;pointer-events:none}.frame:before,.frame:after{content:'';position:absolute;width:32px;height:32px;border:1px solid #d6b880}.frame:before{top:-1px;left:-1px;border-width:1px 0 0 1px}.frame:after{bottom:-1px;right:-1px;border-width:0 1px 1px 0}.top{position:fixed;top:32px;left:5%;right:5%;display:flex;justify-content:space-between;color:#b7b7a7;font-size:10px;letter-spacing:3px;pointer-events:none}.hero{position:fixed;top:24%;left:7%;width:34%;pointer-events:none;text-shadow:0 2px 30px #020708}.eyebrow{font-size:10px;letter-spacing:5px;color:#c8ae79}.hero h1{font:italic clamp(56px,8.3vw,128px)/.83 Georgia,serif;letter-spacing:-.085em;margin:24px 0;color:#fff1d8}.hero h1 small{font-size:.53em;letter-spacing:-.045em}.hero p{font-family:Georgia,'Songti SC',serif;letter-spacing:3px;font-size:14px;line-height:2.2;color:#d8cebb}.rule{width:48px;height:1px;background:#c9ad75;margin:25px 0}.tools{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);display:flex;gap:7px;flex-wrap:wrap;justify-content:center;width:max-content;max-width:92%;padding:8px;border:1px solid #dbc58e29;border-radius:20px;background:#071119b8;backdrop-filter:blur(14px)}button{font:12px system-ui;color:#e8d7b7;border:1px solid #d9bf8438;background:#13221f88;padding:10px 13px;border-radius:12px;cursor:pointer;white-space:nowrap}button:hover,button[aria-pressed=true]{background:#c3a36735;border-color:#d5b879}button:focus-visible{outline:2px solid #f8e1a3}#status{position:fixed;bottom:104px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:1px;color:#c6c5b6;text-align:center;width:90%;pointer-events:none}#camera{position:fixed;right:5%;top:70px;width:130px;border:1px solid #d5b87955;border-radius:10px;transform:scaleX(-1);display:none}#camera.active{display:block}.photo{position:absolute;width:76px;height:91px;padding:4px 4px 13px;background:#fff3da;box-shadow:0 0 14px #ffdc8c80;object-fit:cover;transform-origin:center;will-change:transform;transition:opacity .2s}#error{position:fixed;top:50%;left:10%;right:10%;text-align:center;display:none}input[type=file]{display:none}@media(max-width:720px){.top{top:25px;font-size:8px;letter-spacing:1px}.frame{inset:8px}.hero{top:8%;left:5%;width:90%;text-align:center}.hero h1{font-size:53px;margin:10px 0;line-height:1}.hero h1 br{display:none}.hero h1 small{font-size:.55em}.hero p{font-size:11px;margin:0;letter-spacing:2px}.rule,.extra{display:none}.tools{bottom:18px;gap:5px;padding:6px}button{font-size:11px;padding:8px 10px}#status{bottom:120px;font-size:10px}#camera{width:85px;top:45px}}
 #atmosphere{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}#cards{overflow:hidden}.photo{pointer-events:auto;cursor:zoom-in;border:0;transition:opacity .2s;outline-offset:3px}.photo:focus-visible{outline:2px solid white}#countdown{margin-top:26px;display:flex;gap:14px;align-items:center;font-variant-numeric:tabular-nums;color:#eed9ad}#countdown span{display:flex;flex-direction:column;align-items:center;gap:5px}#countdown b{font:25px Georgia,serif}#countdown small{font-size:8px;letter-spacing:2px;color:#a9ad9e}.shapes{position:fixed;right:5%;top:25%;display:grid;gap:8px}.shapes button{padding:9px 12px;text-align:left;background:#08151c99}.shapes .shape-label{font-size:9px;letter-spacing:3px;color:#bdad8a;margin-bottom:5px}.top span:last-child{color:#d7bd8a}.hero .edition{font-size:9px;letter-spacing:4px;color:#b29e77;margin-top:18px}.tools{z-index:5}.frame{z-index:2}dialog{border:1px solid #c7a66a;background:#09151e;color:#f5e1bf;border-radius:16px;padding:16px;max-width:92vw;max-height:90vh;box-shadow:0 0 60px #0009}dialog::backdrop{background:#02060bd9;backdrop-filter:blur(8px)}dialog img{display:block;max-width:76vw;max-height:70vh;object-fit:contain;border-radius:6px}dialog .dialogbar{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:12px;font-size:12px}#status{z-index:4}.hero{width:33%;top:22%}.hero h1{font-size:clamp(54px,7.5vw,115px)}@media(max-width:720px){.hero{top:8%;width:90%}.hero h1{font-size:49px}.hero .edition{display:none}#countdown{justify-content:center;margin-top:13px;gap:12px}#countdown b{font-size:19px}.shapes{top:auto;right:auto;bottom:151px;left:50%;transform:translateX(-50%);display:flex;gap:4px;white-space:nowrap}.shapes button{padding:6px 8px;font-size:10px}.shapes .shape-label{display:none}#status{bottom:123px}.tools{max-width:96%}.hero p{line-height:1.7}#camera{z-index:6}}@media(max-height:650px) and (min-width:721px){.hero{top:15%}.hero h1{font-size:70px}.hero .extra{display:none}#countdown{margin-top:12px}}
 
@@ -19,7 +19,7 @@
 
 /* V7.4 微信内置网页适配 */
 .wechat .dock{bottom:calc(12px + env(safe-area-inset-bottom, 0px));}.wechat #studio{max-height:75vh;overflow-y:auto;-webkit-overflow-scrolling:touch}.wechat #status{bottom:calc(65px + env(safe-area-inset-bottom, 0px));}.wechat #shareLink{font-size:16px;user-select:text;-webkit-user-select:text;width:100%;}.wechat #wxCardImage{max-width:80vw;max-height:60vh;user-select:auto;-webkit-touch-callout:default;}.wechat #shareFeedback{font-size:12px;color:#ead4a3;min-height:1em;line-height:1.5}.wechat #full{display:none}.wechat input,.wechat textarea,.wechat select{font-size:16px}.wechat dialog{overflow:auto;max-height:80vh}dialog.wx-dialog-fallback[open]{position:fixed;inset:0;margin:auto;z-index:100;display:block;height:max-content;max-width:92vw;box-shadow:0 0 0 100vmax #02060bd9}dialog.wx-dialog-fallback:not([open]){display:none}.wechat #wxCardDialog img{display:block;margin:auto}.wechat #gl{touch-action:none}.wechat .quiet #status{display:none}
-#shareSummary{color:#e8d3aa;font-size:13px;line-height:1.65;overflow-wrap:anywhere}#shareDialog .dialog-actions{justify-content:flex-start}#shareDialog #exportGift{display:inline-block}#shareDialog [hidden],#giftMusic[hidden],#giftPhotos[hidden]{display:none!important}#giftMediaHelp{font-size:12px;color:#c9bda4;line-height:1.7}#giftGallery{max-width:min(94vw,650px);width:100%;overflow:auto}#giftGalleryGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#giftGalleryGrid img{width:100%;max-height:240px;object-fit:contain}#giftGallery h2{font-size:18px} .quiet #giftMusic,.quiet #giftPhotos{display:none}@media(max-width:720px){.dock{width:max-content;max-width:95vw;flex-wrap:wrap;justify-content:center}.dock button{padding:8px 10px}.dock:has(#giftPhotos:not([hidden])),.dock:has(#giftMusic:not([hidden])){border-radius:18px}body:has(#giftPhotos:not([hidden])) #status,body:has(#giftMusic:not([hidden])) #status{bottom:calc(104px + env(safe-area-inset-bottom,0px))}}#cloudLoading{position:fixed;inset:0;z-index:1000;background:#07151e;display:grid;place-content:center;text-align:center;padding:32px;color:#f1dbb5}#cloudLoading[hidden],#shareDialog [hidden]{display:none!important}#cloudSend{background:#c9aa72;color:#14221e;font-weight:600}#cloudMessage{line-height:1.8;max-width:440px}#shareDialog .dialog-actions{flex-wrap:wrap}#cloudProgress{width:100%;height:6px;accent-color:#d8b97f}#cloudHistory{margin-top:14px;max-height:32vh;overflow:auto;text-align:left}#cloudHistory article{padding:10px 0;border-top:1px solid #a98e5944}#cloudHistory article p{margin:3px 0;overflow-wrap:anywhere}#cloudHistory button{margin:4px 5px 0 0}#cloudLoading button{margin:8px auto;white-space:normal}#cloudLoading p{line-height:1.6;overflow-wrap:anywhere}#cloudOpen{background:#d5b67c;color:#192722;font-size:16px;padding:15px 24px}body.receiving #dockShare,body.receiving #dockStudio,body.receiving #dockMovie,body.receiving #studio{display:none!important}body.receiving #giftMusic,body.receiving #giftPhotos{z-index:30}.receiving #cloudHome{display:block}#recipientActions{position:fixed;z-index:40;bottom:calc(20px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;gap:8px;max-width:95%;white-space:nowrap}#recipientActions[hidden],#cloudProgress[hidden],#cloudHistory[hidden]{display:none!important}</style></head><body><canvas id="winter" aria-hidden="true"></canvas><canvas id="atmosphere" aria-hidden="true"></canvas><canvas id="crystal" aria-hidden="true"></canvas><canvas id="winterGL" aria-hidden="true"></canvas><canvas id="gl" aria-label="三维发光粒子圣诞树"></canvas><canvas id="bloom" aria-hidden="true"></canvas><canvas id="magic" aria-hidden="true"></canvas><div id="cards"></div><button id="giftHit" aria-label="打开圣诞礼盒" hidden>打开礼盒</button><div class="frame"></div><div class="top"><span>NOËL VII / THE WINTER EDITION</span><span>✧ &nbsp; 25 DECEMBER</span></div><main class="hero"><div class="eyebrow">THE ART OF A WINTER WISH</div><h1>Merry<br><small>Christmas.</small></h1><div id="toName"></div><p id="greeting">愿你所念皆星河，所遇皆温柔。</p><div class="rule"></div><p class="extra">May every little wish<br> find its way to the stars.</p><div id="rendererLabel" class="renderer-label"></div><div class="edition">UNTIL CHRISTMAS · 圣诞倒计时</div><div id="countdown" aria-label="圣诞倒计时"><span><b id="days">--</b><small>DAYS</small></span><span><b id="hours">--</b><small>HRS</small></span><span><b id="mins">--</b><small>MIN</small></span><span><b id="secs">--</b><small>SEC</small></span></div></main><aside class="panel" id="studio" hidden aria-label="控制面板"><div class="panel-head"><h2>Winter studio</h2><button id="closeStudio" aria-label="关闭控制面板">关闭 ×</button></div><h3>01 / 粒子形态</h3><nav class="shapes" aria-label="粒子形态"><div class="shape-label">CONSTELLATIONS</div><button data-shape="0" aria-pressed="true">♧ 圣诞树</button><button data-shape="1" aria-pressed="false">♡ 爱心</button><button data-shape="2" aria-pressed="false">◎ 星球</button><button data-shape="3" aria-pressed="false">✧ NOËL</button></nav><h3>02 / 圣诞特效与礼物</h3><div class="magic-tools" aria-label="圣诞特效"><button id="scene" aria-pressed="true">冰湖</button><button id="material" aria-pressed="true">◇ 水晶</button><button id="fireworks">✧ 烟花</button><button id="gift" class="primary">礼物</button><button id="butterfly" aria-pressed="false">蝴蝶</button><button id="movie" aria-pressed="false">电影模式</button><button id="personal">专属姓名</button><button id="cardSave">贺卡</button><button id="shareGift">分享礼物</button><button id="quiet">纯净</button></div><h3>03 / 交互与素材</h3><div class="tools"><button id="scatter" aria-pressed="false">✧ 星尘</button><button id="replay">↻ 重放</button><button id="theme">◈ 香槟金</button><button id="snow" aria-pressed="true">❄ 飘雪</button><button id="hand" aria-pressed="false">手势控制</button><button id="photos">＋ 照片</button><button id="music">♫ 音乐</button><button id="wish">祝福</button><button id="orbit" aria-pressed="true">运镜</button><button id="full">全屏</button></div><h3>04 / 光效与性能</h3><div class="light-control"><label for="lightLevel">粒子亮度 <output id="lightValue">65%</output></label><input id="lightLevel" type="range" min="35" max="100" value="65" step="5" aria-label="粒子亮度"><p class="hint">柔光默认 65%，可实时微调。手机自动采用省电流畅模式，高画质可手动开启。</p></div><select id="quality" aria-label="画质"><option value="auto">自动适配设备</option><option value="high">高画质</option><option value="low">流畅模式</option></select><p class="hint" id="qualityInfo" aria-live="off">根据运行速度调整粒子密度与渲染分辨率。</p></aside><div class="dock"><button id="dockMovie">播放电影</button><button id="dockStudio" aria-controls="studio" aria-expanded="false">控制面板</button><button id="dockQuiet">沉浸</button><button id="dockShare">送礼物</button><button id="giftMusic" hidden>♫ 播放专属音乐</button><button id="giftPhotos" hidden>专属照片</button><button id="recipientHome" hidden>制作我的礼物</button></div><button id="exitQuiet">退出纯净模式 · Esc</button><video id="camera" autoplay playsinline muted></video><div id="status" role="status">拖动旋转 · 滚轮缩放 · 双击星尘散开</div><input id="photoInput" type="file" accept="image/*" multiple><input id="musicInput" type="file" accept="audio/*"><dialog id="photoDialog"><img id="largePhoto" alt="照片预览"><div class="dialogbar"><span id="photoName"></span><button id="closePhoto">关闭 ×</button></div></dialog><dialog id="personalDialog"><h2>To someone special.</h2><label for="nameInput">收礼人姓名（最多 16 字）</label><input id="nameInput" maxlength="16" placeholder="例如：小星 / Alice"><label for="wishInput">专属祝福</label><textarea id="wishInput" maxlength="60"></textarea><div class="dialog-actions"><button id="cancelPersonal">取消</button><button id="savePersonal">生成专属星光</button></div></dialog><dialog id="shareDialog"><h2>送出你的专属礼物</h2><p id="shareSummary"></p><p id="shareHelp"></p><input id="shareLink" readonly aria-label="专属链接"><div class="dialog-actions"><button id="cloudSend" hidden>一键生成礼物链接</button><button id="deleteCloudGift" hidden>我的礼物</button><button id="cloudDiscard" hidden>取消本次重试</button><button id="copyGift">复制专属链接</button><button id="exportGift">导出完整礼物网页</button><button id="closeShare">关闭</button></div><p id="giftMediaHelp"></p><p id="shareFeedback" role="status" aria-live="polite"></p><progress id="cloudProgress" max="100" value="0" hidden aria-label="赠送进度"></progress><div id="cloudHistory" hidden></div></dialog><dialog id="giftGallery"><h2>送给你的专属照片</h2><div id="giftGalleryGrid"></div><div class="dialog-actions"><button id="closeGallery">关闭</button></div></dialog><dialog id="wxCardDialog"><h2>保存圣诞贺卡</h2><p>长按图片，选择保存图片或发送给朋友。</p><img id="wxCardImage" alt="专属圣诞贺卡"><div class="dialog-actions"><button id="wxCardClose">关闭</button></div></dialog><div id="intro" role="dialog" aria-label="欢迎进入冬夜序章"><div class="intro-mark">✧</div><div class="intro-kicker">NOËL VII · THE WINTER EDITION</div><div class="intro-title">The Winter Wish.</div><p>在极光下，许一个圣诞愿望。</p><button id="enterWinter">开启星光之旅</button></div><div id="error">当前设备无法启动图形渲染。请更新微信或系统后重试。</div>
+#shareSummary{color:#e8d3aa;font-size:13px;line-height:1.65;overflow-wrap:anywhere}#shareDialog .dialog-actions{justify-content:flex-start}#shareDialog #exportGift{display:inline-block}#shareDialog [hidden],#giftMusic[hidden],#giftPhotos[hidden]{display:none!important}#giftMediaHelp{font-size:12px;color:#c9bda4;line-height:1.7}#giftGallery{max-width:min(94vw,650px);width:100%;overflow:auto}#giftGalleryGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#giftGalleryGrid img{width:100%;max-height:240px;object-fit:contain}#giftGallery h2{font-size:18px} .quiet #giftMusic,.quiet #giftPhotos{display:none}@media(max-width:720px){.dock{width:max-content;max-width:95vw;flex-wrap:wrap;justify-content:center}.dock button{padding:8px 10px}.dock:has(#giftPhotos:not([hidden])),.dock:has(#giftMusic:not([hidden])){border-radius:18px}body:has(#giftPhotos:not([hidden])) #status,body:has(#giftMusic:not([hidden])) #status{bottom:calc(104px + env(safe-area-inset-bottom,0px))}}#cloudLoading{position:fixed;inset:0;z-index:1000;background:#07151e;display:grid;place-content:center;text-align:center;padding:32px;color:#f1dbb5}#cloudLoading[hidden],#shareDialog [hidden]{display:none!important}#cloudSend{background:#c9aa72;color:#14221e;font-weight:600}#cloudMessage{line-height:1.8;max-width:440px}#shareDialog .dialog-actions{flex-wrap:wrap}#cloudProgress{width:100%;height:6px;accent-color:#d8b97f}#cloudHistory{margin-top:14px;max-height:32vh;overflow:auto;text-align:left}#cloudHistory article{padding:10px 0;border-top:1px solid #a98e5944}#cloudHistory article p{margin:3px 0;overflow-wrap:anywhere}#cloudHistory button{margin:4px 5px 0 0}#cloudLoading button{margin:8px auto;white-space:normal}#cloudLoading p{line-height:1.6;overflow-wrap:anywhere}#cloudOpen{background:#d5b67c;color:#192722;font-size:16px;padding:15px 24px}body.receiving #dockShare,body.receiving #dockStudio,body.receiving #dockMovie,body.receiving #studio{display:none!important}body.receiving #giftMusic,body.receiving #giftPhotos{z-index:30}.receiving #cloudHome{display:block}#recipientActions{position:fixed;z-index:40;bottom:calc(20px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;gap:8px;max-width:95%;white-space:nowrap}#recipientActions[hidden],#cloudProgress[hidden],#cloudHistory[hidden]{display:none!important}#shareImage{background:#d5b67c;color:#192722;font-weight:650}#shareImagePanel{margin-top:14px;border-top:1px solid #bda36b55;padding-top:12px;text-align:center}#shareImagePanel[hidden]{display:none!important}#shareImagePanel img{width:100%;max-width:340px;max-height:50vh;object-fit:contain;margin:12px auto;user-select:auto;-webkit-touch-callout:default}#shareImagePanel img[hidden]{display:none!important}#shareImagePanel label{display:block;font-size:12px;color:#e7d1ad;margin:8px}#shareImagePanel input{accent-color:#d5b67c}#shareImageNote{font-size:12px;line-height:1.6;color:#c9bda4}#shareImagePanel button{margin:4px}</style></head><body><canvas id="winter" aria-hidden="true"></canvas><canvas id="atmosphere" aria-hidden="true"></canvas><canvas id="crystal" aria-hidden="true"></canvas><canvas id="winterGL" aria-hidden="true"></canvas><canvas id="gl" aria-label="三维发光粒子圣诞树"></canvas><canvas id="bloom" aria-hidden="true"></canvas><canvas id="magic" aria-hidden="true"></canvas><div id="cards"></div><button id="giftHit" aria-label="打开圣诞礼盒" hidden>打开礼盒</button><div class="frame"></div><div class="top"><span>NOËL VII / THE WINTER EDITION</span><span>✧ &nbsp; 25 DECEMBER</span></div><main class="hero"><div class="eyebrow">THE ART OF A WINTER WISH</div><h1>Merry<br><small>Christmas.</small></h1><div id="toName"></div><p id="greeting">愿你所念皆星河，所遇皆温柔。</p><div class="rule"></div><p class="extra">May every little wish<br> find its way to the stars.</p><div id="rendererLabel" class="renderer-label"></div><div class="edition">UNTIL CHRISTMAS · 圣诞倒计时</div><div id="countdown" aria-label="圣诞倒计时"><span><b id="days">--</b><small>DAYS</small></span><span><b id="hours">--</b><small>HRS</small></span><span><b id="mins">--</b><small>MIN</small></span><span><b id="secs">--</b><small>SEC</small></span></div></main><aside class="panel" id="studio" hidden aria-label="控制面板"><div class="panel-head"><h2>Winter studio</h2><button id="closeStudio" aria-label="关闭控制面板">关闭 ×</button></div><h3>01 / 粒子形态</h3><nav class="shapes" aria-label="粒子形态"><div class="shape-label">CONSTELLATIONS</div><button data-shape="0" aria-pressed="true">♧ 圣诞树</button><button data-shape="1" aria-pressed="false">♡ 爱心</button><button data-shape="2" aria-pressed="false">◎ 星球</button><button data-shape="3" aria-pressed="false">✧ NOËL</button></nav><h3>02 / 圣诞特效与礼物</h3><div class="magic-tools" aria-label="圣诞特效"><button id="scene" aria-pressed="true">冰湖</button><button id="material" aria-pressed="true">◇ 水晶</button><button id="fireworks">✧ 烟花</button><button id="gift" class="primary">礼物</button><button id="butterfly" aria-pressed="false">蝴蝶</button><button id="movie" aria-pressed="false">电影模式</button><button id="personal">专属姓名</button><button id="cardSave">贺卡</button><button id="shareGift">分享礼物</button><button id="quiet">纯净</button></div><h3>03 / 交互与素材</h3><div class="tools"><button id="scatter" aria-pressed="false">✧ 星尘</button><button id="replay">↻ 重放</button><button id="theme">◈ 香槟金</button><button id="snow" aria-pressed="true">❄ 飘雪</button><button id="hand" aria-pressed="false">手势控制</button><button id="photos">＋ 照片</button><button id="music">♫ 音乐</button><button id="wish">祝福</button><button id="orbit" aria-pressed="true">运镜</button><button id="full">全屏</button></div><h3>04 / 光效与性能</h3><div class="light-control"><label for="lightLevel">粒子亮度 <output id="lightValue">65%</output></label><input id="lightLevel" type="range" min="35" max="100" value="65" step="5" aria-label="粒子亮度"><p class="hint">柔光默认 65%，可实时微调。手机自动采用省电流畅模式，高画质可手动开启。</p></div><select id="quality" aria-label="画质"><option value="auto">自动适配设备</option><option value="high">高画质</option><option value="low">流畅模式</option></select><p class="hint" id="qualityInfo" aria-live="off">根据运行速度调整粒子密度与渲染分辨率。</p></aside><div class="dock"><button id="dockMovie">播放电影</button><button id="dockStudio" aria-controls="studio" aria-expanded="false">控制面板</button><button id="dockQuiet">沉浸</button><button id="dockShare">送礼物</button><button id="giftMusic" hidden>♫ 播放专属音乐</button><button id="giftPhotos" hidden>专属照片</button><button id="recipientHome" hidden>制作我的礼物</button></div><button id="exitQuiet">退出纯净模式 · Esc</button><video id="camera" autoplay playsinline muted></video><div id="status" role="status">拖动旋转 · 滚轮缩放 · 双击星尘散开</div><input id="photoInput" type="file" accept="image/*" multiple><input id="musicInput" type="file" accept="audio/*"><dialog id="photoDialog"><img id="largePhoto" alt="照片预览"><div class="dialogbar"><span id="photoName"></span><button id="closePhoto">关闭 ×</button></div></dialog><dialog id="personalDialog"><h2>To someone special.</h2><label for="nameInput">收礼人姓名（最多 16 字）</label><input id="nameInput" maxlength="16" placeholder="例如：小星 / Alice"><label for="wishInput">专属祝福</label><textarea id="wishInput" maxlength="60"></textarea><div class="dialog-actions"><button id="cancelPersonal">取消</button><button id="savePersonal">生成专属星光</button></div></dialog><dialog id="shareDialog"><h2>送出你的专属礼物</h2><p style="font-size:11px;color:#bda989;margin:0 0 8px">V7.8.1 · 一键图片赠送</p><p id="shareSummary"></p><p id="shareHelp"></p><input id="shareLink" readonly aria-label="专属链接"><div class="dialog-actions"><button id="shareImage" style="background:#c9aa72;color:#14221e;font-weight:650;width:100%">一键生成礼物图片</button><button id="cloudSend" hidden>一键生成礼物链接</button><button id="deleteCloudGift" hidden>我的礼物</button><button id="cloudDiscard" hidden>取消本次重试</button><button id="copyGift">复制专属链接</button><button id="exportGift">导出完整礼物网页</button><button id="closeShare">关闭</button></div><p id="giftMediaHelp"></p><p id="shareFeedback" role="status" aria-live="polite"></p><progress id="cloudProgress" max="100" value="0" hidden aria-label="赠送进度"></progress><div id="cloudHistory" hidden></div><section id="shareImagePanel" hidden><label id="shareImagePhotoLabel" hidden><input id="shareImagePhoto" type="checkbox"> 在分享图上展示第一张照片</label><img id="shareImagePreview" alt="带礼物二维码的专属分享图片" hidden><p id="shareImageNote" role="status"></p><button id="sendGiftImage" hidden>直接分享图片</button><button id="saveGiftImage" hidden>保存图片</button></section></dialog><dialog id="giftGallery"><h2>送给你的专属照片</h2><div id="giftGalleryGrid"></div><div class="dialog-actions"><button id="closeGallery">关闭</button></div></dialog><dialog id="wxCardDialog"><h2>保存圣诞贺卡</h2><p>长按图片，选择保存图片或发送给朋友。</p><img id="wxCardImage" alt="专属圣诞贺卡"><div class="dialog-actions"><button id="wxCardClose">关闭</button></div></dialog><div id="intro" role="dialog" aria-label="欢迎进入冬夜序章"><div class="intro-mark">✧</div><div class="intro-kicker">NOËL VII · THE WINTER EDITION</div><div class="intro-title">The Winter Wish.</div><p>在极光下，许一个圣诞愿望。</p><button id="enterWinter">开启星光之旅</button></div><div id="error">当前设备无法启动图形渲染。请更新微信或系统后重试。</div>
 <div id="cloudLoading" hidden role="status"><p id="cloudMessage"></p><button id="cloudRetry" hidden>重新加载礼物</button><button id="cloudOpen" hidden>开启我的礼物</button><button id="cloudHome" hidden>返回首页</button></div><script>
 'use strict';const $=id=>document.getElementById(id),canvas=$('gl'), isWeChat=/MicroMessenger/i.test(navigator.userAgent), mobileDevice=isWeChat||matchMedia('(pointer: coarse)').matches||innerWidth<=720, gl=(isWeChat||(mobileDevice&&!new URLSearchParams(location.search).has('webgl')))?null:canvas.getContext('webgl',{alpha:true,antialias:false,premultipliedAlpha:true,preserveDrawingBuffer:true});document.body.classList.toggle('wechat',isWeChat);for(const d of document.querySelectorAll('dialog')){if(typeof d.showModal!=='function'){d.classList.add('wx-dialog-fallback');d.showModal=function(){this.setAttribute('open','')};d.close=function(){this.removeAttribute('open')}}}const ctx=gl?null:canvas.getContext('2d');if(!gl&&!ctx){$('error').style.display='block';throw Error('Canvas unavailable')}
 const TAU=Math.PI*2;let seed=20261225;const rng=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296),rnd=(a,b)=>a+(b-a)*rng();const data=[];function point(x,y,z,size,kind,tone){const a=rnd(0,TAU),r=rnd(1.7,4.6),v=rnd(-.4,4.9);data.push(x,y,z,Math.cos(a)*r,v,Math.sin(a)*r,size,kind,tone,rng())}
@@ -183,16 +183,1280 @@ let memoryHistory=[];
 function readHistory(){try{let raw=JSON.parse(localStorage.getItem(HISTORY_KEY)||'[]');if(Array.isArray(raw)&&localStorage.getItem(HISTORY_KEY)!==null)memoryHistory=raw.filter(x=>uuidValid(x.id)&&uuidValid(x.token)).slice(0,30)}catch(_){}return memoryHistory}
 function writeHistory(items){memoryHistory=items.slice(0,30);try{localStorage.setItem(HISTORY_KEY,JSON.stringify(memoryHistory));return true}catch(_){return false}}
 function migrateHistory(){let items=readHistory();try{let last=JSON.parse(localStorage.getItem('noel-last-cloud-gift')||'null');if(last&&uuidValid(last.id)&&uuidValid(last.token)&&!items.some(x=>x.id===last.id)){if(writeHistory([...items,{id:last.id,token:last.token,name:'旧版礼物（仅可删除）'}]))localStorage.removeItem('noel-last-cloud-gift')}}catch(_){}}
-function showHistory(){let items=readHistory(),box=$('cloudHistory');box.replaceChildren();$('deleteCloudGift').hidden=!items.length||!cloudReady();if(!items.length){box.hidden=true;return}for(let item of items){let a=document.createElement('article'),p=document.createElement('p');p.textContent=(item.name||'未命名礼物')+(item.expires?' · '+new Date(item.expires).toLocaleDateString()+' 到期':'');a.append(p);if(item.key){let b=document.createElement('button');b.textContent='复制链接';b.onclick=()=>{if(cloudBusy)return;cloudResult=cloudLink(item.id,item.key);$('shareLink').value=cloudResult;$('copyGift').disabled=false;copyCloudLink()};a.append(b)}let del=document.createElement('button');del.textContent='删除';del.onclick=async()=>{if(cloudBusy||!confirm('删除此礼物？已发送的链接将失效。'))return;del.disabled=true;try{let ok=await rpcCloud('noel_delete_gift',{p_id:item.id,p_token:item.token});if(ok!==true)throw Error('礼物不存在或删除凭据无效');writeHistory(readHistory().filter(x=>x.id!==item.id));if(cloudResult.includes(item.id)){cloudResult='';$('shareLink').value='';$('copyGift').disabled=true}showHistory();$('shareFeedback').textContent='礼物已删除'}catch(e){$('shareFeedback').textContent='删除失败：'+e.message;del.disabled=false}};a.append(del);box.append(a)}}
+function showHistory(){let items=readHistory(),box=$('cloudHistory');box.replaceChildren();$('deleteCloudGift').hidden=!items.length||!cloudReady();if(!items.length){box.hidden=true;return}for(let item of items){let a=document.createElement('article'),p=document.createElement('p');p.textContent=(item.name||'未命名礼物')+(item.expires?' · '+new Date(item.expires).toLocaleDateString()+' 到期':'');a.append(p);if(item.key){let b=document.createElement('button');b.textContent='复制链接';b.onclick=()=>{if(cloudBusy)return;cloudResult=cloudLink(item.id,item.key);resetGiftImage();$('shareLink').value=cloudResult;syncGiftImage();$('copyGift').disabled=false;copyCloudLink()};a.append(b)}let del=document.createElement('button');del.textContent='删除';del.onclick=async()=>{if(cloudBusy||!confirm('删除此礼物？已发送的链接将失效。'))return;del.disabled=true;try{let ok=await rpcCloud('noel_delete_gift',{p_id:item.id,p_token:item.token});if(ok!==true)throw Error('礼物不存在或删除凭据无效');writeHistory(readHistory().filter(x=>x.id!==item.id));if(cloudResult.includes(item.id)){cloudResult='';resetGiftImage();$('shareLink').value='';$('copyGift').disabled=true}showHistory();$('shareFeedback').textContent='礼物已删除'}catch(e){$('shareFeedback').textContent='删除失败：'+e.message;del.disabled=false}};a.append(del);box.append(a)}}
 async function copyCloudLink(){let input=$('shareLink'),url=input.value;if(!url||url!==cloudResult)return;let ok=false;try{await navigator.clipboard.writeText(url);ok=true}catch(_){}if(!ok){input.focus();input.select();input.setSelectionRange(0,url.length);try{ok=document.execCommand('copy')}catch(_){}}$('shareFeedback').textContent=ok?'已复制完整专属链接，直接粘贴到微信即可。':'请长按复制完整链接（包括 #k= 后的密钥）。'}
 const oldShareOpen=$('shareGift').onclick,oldCopy=$('copyGift').onclick;
 $('shareDialog').addEventListener('cancel',e=>{if(cloudBusy)e.preventDefault()});
-$('shareGift').onclick=()=>{if(cloudBusy)return;oldShareOpen();cloudResult='';migrateHistory();showHistory();$('cloudHistory').hidden=true;$('cloudProgress').hidden=true;let enabled=cloudReady()&&location.protocol==='https:';$('cloudSend').hidden=!enabled;$('cloudSend').disabled=false;$('cloudDiscard').hidden=!pendingGift;$('cloudSend').textContent=pendingGift?'重试上次礼物':'一键生成礼物链接';if(enabled){$('shareLink').value='';$('copyGift').disabled=true;$('exportGift').hidden=true;$('shareHelp').textContent='照片、音乐与设置会一起加密上传。完成后复制链接发给微信好友。';$('giftMediaHelp').textContent='礼物有效期 30 天，音乐最多 5 MB。完整链接可解密，请只发送给信任的人。';if(pendingGift)$('shareFeedback').textContent='上次上传结果未确认。重试将继续原礼物，避免重复创建。'}else{$('exportGift').hidden=false;$('giftMediaHelp').textContent+=' 云端一键赠送尚未配置；请完成首次 Supabase 配置。'}};
+$('shareGift').onclick=()=>{if(cloudBusy)return;oldShareOpen();cloudResult='';resetGiftImage();migrateHistory();showHistory();$('cloudHistory').hidden=true;$('cloudProgress').hidden=true;let enabled=cloudReady()&&location.protocol==='https:';$('cloudSend').hidden=!enabled;$('cloudSend').disabled=false;$('cloudDiscard').hidden=!pendingGift;$('cloudSend').textContent=pendingGift?'重试上次礼物':'一键生成礼物链接';if(enabled){$('shareLink').value='';$('copyGift').disabled=true;$('exportGift').hidden=true;$('shareHelp').textContent='点击「一键生成礼物图片」即可自动上传完整作品并生成带二维码的图片，也可单独生成链接。';$('giftMediaHelp').textContent='礼物有效期 30 天，音乐最多 5 MB。完整链接可解密，请只发送给信任的人。';if(pendingGift)$('shareFeedback').textContent='上次上传结果未确认。重试将继续原礼物，避免重复创建。'}else{$('exportGift').hidden=false;$('giftMediaHelp').textContent+=' 云端一键赠送尚未配置；请完成首次 Supabase 配置。'}};
 $('cloudDiscard').onclick=()=>{if(cloudBusy)return;if(!confirm('放弃重试？此前若已上传成功，旧记录可能仍保留至过期。'))return;pendingGift=null;$('cloudDiscard').hidden=true;$('cloudSend').textContent='一键生成礼物链接';$('shareFeedback').textContent='已取消本次重试，可以重新制作礼物。'};
-$('cloudSend').onclick=async()=>{if(cloudBusy)return;cloudBusy=true;let b=$('cloudSend');b.disabled=true;$('copyGift').disabled=true;$('closeShare').disabled=true;$('deleteCloudGift').disabled=true;$('cloudDiscard').hidden=true;cloudResult='';$('shareLink').value='';try{if(!pendingGift){progress(2,'正在准备礼物…');let p=await cloudPayload();progress(50,'正在加密完整作品…');let sealed=await sealGift(p);pendingGift={id:makeUUID(),token:makeUUID(),name:p.name||'专属圣诞礼物',...sealed}}let x=pendingGift;progress(70,'正在上传礼物，请保持页面打开…');let result=await rpcCloud('noel_create_gift_v77',{p_body:x.body,p_id:x.id,p_token:x.token});if(result?.id!==x.id||result?.delete_token!==x.token)throw Error('云端未返回完整结果');cloudResult=cloudLink(x.id,x.key);$('shareLink').value=cloudResult;let saved=writeHistory([{id:x.id,token:x.token,key:x.key,name:x.name,expires:result.expires_at},...readHistory().filter(y=>y.id!==x.id)]);pendingGift=null;showHistory();$('copyGift').disabled=false;b.textContent='生成另一份礼物';progress(100,saved?'礼物已生成！复制链接发给好友。':'礼物已生成！本机无法保存历史，请立即复制并妥善保存链接。')}catch(e){$('cloudProgress').hidden=true;$('shareFeedback').textContent='赠送失败：'+e.message+(pendingGift?'。可安全重试同一份礼物。':'。请调整后重试。');b.textContent=pendingGift?'重试上次礼物':'一键生成礼物链接';$('cloudDiscard').hidden=!pendingGift}finally{cloudBusy=false;b.disabled=false;$('closeShare').disabled=false;$('deleteCloudGift').disabled=false}};
+$('cloudSend').onclick=async()=>{if(cloudBusy)return;cloudBusy=true;let b=$('cloudSend');b.disabled=true;$('copyGift').disabled=true;$('closeShare').disabled=true;$('deleteCloudGift').disabled=true;$('cloudDiscard').hidden=true;cloudResult='';resetGiftImage();$('shareLink').value='';try{if(!pendingGift){progress(2,'正在准备礼物…');let p=await cloudPayload();progress(50,'正在加密完整作品…');let sealed=await sealGift(p);pendingGift={id:makeUUID(),token:makeUUID(),name:p.name||'专属圣诞礼物',preview:giftImageMeta(p),...sealed}}let x=pendingGift;progress(70,'正在上传礼物，请保持页面打开…');let result=await rpcCloud('noel_create_gift_v77',{p_body:x.body,p_id:x.id,p_token:x.token});if(result?.id!==x.id||result?.delete_token!==x.token)throw Error('云端未返回完整结果');cloudResult=cloudLink(x.id,x.key);giftImageCache={url:cloudResult,meta:x.preview};$('shareLink').value=cloudResult;let saved=writeHistory([{id:x.id,token:x.token,key:x.key,name:x.name,expires:result.expires_at},...readHistory().filter(y=>y.id!==x.id)]);pendingGift=null;showHistory();$('copyGift').disabled=false;b.textContent='生成另一份礼物';progress(100,saved?'礼物已生成！可复制链接或生成礼物图片。':'礼物已生成！本机无法保存历史，请立即保存分享图片或链接。');syncGiftImage()}catch(e){$('cloudProgress').hidden=true;$('shareFeedback').textContent='赠送失败：'+e.message+(pendingGift?'。可安全重试同一份礼物。':'。请调整后重试。');b.textContent=pendingGift?'重试上次礼物':'一键生成礼物链接';$('cloudDiscard').hidden=!pendingGift}finally{cloudBusy=false;b.disabled=false;$('closeShare').disabled=false;$('deleteCloudGift').disabled=false}};
 $('copyGift').onclick=()=>cloudResult?copyCloudLink():oldCopy();$('deleteCloudGift').onclick=()=>{showHistory();$('cloudHistory').hidden=!$('cloudHistory').hidden};
 async function loadCloudGift(){let id=new URLSearchParams(location.search).get('g');if(!id||cloudLoadingBusy)return;cloudLoadingBusy=true;enterWinter();let overlay=$('cloudLoading');overlay.hidden=false;$('cloudRetry').hidden=true;$('cloudOpen').hidden=true;$('cloudHome').hidden=true;$('cloudMessage').textContent='正在打开你的专属圣诞礼物…';try{let secret=new URLSearchParams(location.hash.slice(1)).get('k');if(!secret||secret.length!==43)throw Error('分享链接缺少完整密钥，请让好友重新发送完整链接');if(!uuidValid(id))throw Error('礼物编号无效');let result=await rpcCloud('noel_get_gift',{p_id:id});if(!result?.body)throw Error('礼物已过期、被删除或不存在');let p=await openCloud(result.body,secret);applyGift(p);document.body.classList.add('receiving');$('studio').hidden=true;$('cloudMessage').textContent=(p.name?'To '+String(p.name).slice(0,16)+' · ':'')+'有一份专属圣诞礼物送给你';$('cloudOpen').hidden=false;$('cloudOpen').onclick=()=>{overlay.hidden=true;$('recipientHome').hidden=false;$('recipientHome').onclick=()=>location.assign(homeLink());status('专属礼物已载入 · 点击照片查看');if(audio&&audio.paused){$('giftMusic').click()} };}catch(e){$('cloudMessage').textContent='无法打开礼物：'+e.message;$('cloudRetry').hidden=false;$('cloudHome').hidden=false}finally{cloudLoadingBusy=false}}
 $('cloudRetry').onclick=loadCloudGift;$('cloudHome').onclick=()=>location.assign(homeLink());
+/* QRCode for JavaScript, Copyright (c) 2009 Kazuhiko Arase. MIT license.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. */
+const LocalGiftQR=(()=>{const modules={"./QR8bitByte":function(module,exports,require){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+},"./QRBitBuffer":function(module,exports,require){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+},"./QRErrorCorrectLevel":function(module,exports,require){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+},"./QRMaskPattern":function(module,exports,require){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+},"./QRMath":function(module,exports,require){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+},"./QRMode":function(module,exports,require){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+},"./QRPolynomial":function(module,exports,require){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+},"./QRRSBlock":function(module,exports,require){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+},"./QRUtil":function(module,exports,require){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+},"./index":function(module,exports,require){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+}},cache={};function require(n){if(!cache[n]){let m=cache[n]={exports:{}};modules[n](m,m.exports,require)}return cache[n].exports}return require('./index')})();
+
+// V7.8: private, local QR card; the full URL including its key is never sent to a QR service.
+let giftImageCache=null,giftImageBlob=null,giftImageObjectURL='',giftImageJob=0;
+function giftImageMeta(p){return {name:String(p.name||'').slice(0,16),wish:String(p.wish||'圣诞快乐').slice(0,60),theme:Number(p.theme)||0,shape:Number(p.shape)||0,light:Number(p.light)||65,firstPhoto:p.photos?.[0]?.src||''}}
+function resetGiftImage(){giftImageJob++;giftImageBlob=null;if(giftImageObjectURL){URL.revokeObjectURL(giftImageObjectURL);giftImageObjectURL=''}$('shareImagePanel').hidden=true;$('shareImagePreview').hidden=true;$('shareImagePreview').removeAttribute('src');$('sendGiftImage').hidden=true;$('saveGiftImage').hidden=true;$('shareImagePhoto').checked=false;$('shareImage').disabled=false;$('shareImage').hidden=false;$('shareImage').textContent='一键生成礼物图片';$('shareImageNote').textContent='';}
+function syncGiftImage(){$('shareImage').hidden=false;$('shareImage').textContent=cloudResult?'查看 / 生成礼物图片':'一键生成礼物图片';}
+function drawGiftQR(g,url,x,y,max){let q=new LocalGiftQR(-1,0);q.addData(url);q.make();let n=q.getModuleCount(),unit=Math.floor(max/(n+8)),size=(n+8)*unit;if(unit<3)throw Error('礼物链接太长，无法生成清晰二维码');x+=Math.floor((max-size)/2);y+=Math.floor((max-size)/2);g.fillStyle='#fff';g.fillRect(x,y,size,size);g.fillStyle='#101418';for(let r=0;r<n;r++)for(let c=0;c<n;c++)if(q.isDark(r,c))g.fillRect(x+(c+4)*unit,y+(r+4)*unit,unit,unit);}
+function giftImageText(g,text,x,y,max,lineHeight){let line='',lines=[];for(let c of String(text)){if(g.measureText(line+c).width>max&&line){lines.push(line);line=c}else line+=c}if(line)lines.push(line);for(let t of lines){g.fillText(t,x,y);y+=lineHeight}return y;}
+async function makeGiftShareCanvas(meta,url,includePhoto){let cv=document.createElement('canvas');cv.width=1080;cv.height=1500;let g=cv.getContext('2d'),palette=[['#071a17','#244c39','#7bcfa0','#f3d395'],['#071522','#20486b','#83d4fa','#e3f7ff'],['#1c1024','#552d4e','#ef9dbb','#ffe1b6']][meta.theme]||['#071a17','#244c39','#7bcfa0','#f3d395'];let bg=g.createRadialGradient(540,550,15,540,650,850);bg.addColorStop(0,palette[1]);bg.addColorStop(1,palette[0]);g.fillStyle=bg;g.fillRect(0,0,1080,1500);g.strokeStyle=palette[3]+'70';g.lineWidth=2;g.strokeRect(36,36,1008,1428);g.textAlign='center';g.fillStyle=palette[3];g.font='22px Georgia';g.fillText('N O Ë L   /   A   G I F T   O F   L I G H T',540,100);g.font='italic 80px Georgia';g.fillStyle='#fff0da';g.fillText('Merry Christmas',540,205,950);g.font='32px system-ui';g.fillStyle=palette[3];g.fillText(meta.name?'To '+meta.name:'送你一份星光',540,265,900);
+let seed=271225;const rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);function dot(x,y,r,color,a){g.globalAlpha=a;g.fillStyle=color;g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fill()}for(let i=0;i<320;i++)dot(60+rand()*960,305+rand()*570,.5+rand()*1.5,'#fff1d8',.15+rand()*.3);let cx=540,cy=includePhoto&&meta.firstPhoto?565:585,sc=includePhoto&&meta.firstPhoto?105:135;let light=Math.max(.35,Math.min(1,meta.light/100));if(meta.shape===3){g.save();g.fillStyle=palette[3];g.font='bold 105px system-ui';g.shadowColor=palette[3];g.shadowBlur=15;g.fillText(meta.name||'NOËL',cx,cy+35,850);g.restore()}else for(let i=0;i<8500;i++){let a=rand()*Math.PI*2,f=Math.sqrt(rand()),x,y,col=palette[2];if(meta.shape===1){x=16*Math.sin(a)**3*.098*f;y=(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a))*.105*f;col=i%5===0?'#ffe0ba':i%2?'#ff9cb4':'#ed648b'}else if(meta.shape===2){if(i%5===0){let r=1.83+rand()*.18;x=Math.cos(a)*r;y=Math.sin(a)*r*.29;col=palette[3]}else{let r=1.42*f;x=Math.cos(a)*r;y=Math.sin(a)*r;col=i%3?'#79caff':'#d6f2ff'}}else{let h=rand()*3.9,r=radius(h,a)*Math.sqrt(rand());x=Math.cos(a)*r;y=h-1.95;if(i%7===0){let u=rand(),r=(1.48*Math.pow(1-u,.88)+.035)*1.04;x=Math.cos(u*Math.PI*2*5.3)*r;y=.08+4.05*u-1.95;col=palette[3]}}dot(cx+x*sc,cy-y*sc*.91,.65+rand()*1.7,col,(.3+rand()*.6)*(.65+light*.45))}g.globalAlpha=1;if(meta.shape===0){g.fillStyle=palette[3];g.font='55px Georgia';g.fillText('✦',cx,cy-2.04*sc*.91)}
+if(includePhoto&&meta.firstPhoto){let im=new Image();im.src=meta.firstPhoto;await im.decode();let x=760,y=640,w=200,h=154;g.fillStyle='#f8ebd6';g.fillRect(x-8,y-8,w+16,h+26);let r=Math.max(w/im.naturalWidth,h/im.naturalHeight),sw=w/r,sh=h/r;g.drawImage(im,(im.naturalWidth-sw)/2,(im.naturalHeight-sh)/2,sw,sh,x,y,w,h)}g.fillStyle='#f5e8d6';g.font='30px system-ui';giftImageText(g,meta.wish,540,880,880,40);g.strokeStyle=palette[3]+'65';g.beginPath();g.moveTo(100,1000);g.lineTo(980,1000);g.stroke();drawGiftQR(g,url,350,1020,380);g.fillStyle=palette[3];g.font='25px system-ui';g.fillText('微信长按识别二维码 · 开启完整礼物',540,1432,930);return cv;}
+async function openGiftImage(){if(cloudBusy||!cloudResult)return;let url=cloudResult,job=++giftImageJob;let panel=$('shareImagePanel');panel.hidden=false;$('shareImage').disabled=true;$('shareImagePreview').hidden=true;$('sendGiftImage').hidden=true;$('saveGiftImage').hidden=true;$('shareImageNote').textContent='正在生成专属礼物图片…';try{let meta=giftImageCache?.url===url?giftImageCache.meta:null;if(!meta){let u=new URL(url),id=u.searchParams.get('g'),key=new URLSearchParams(u.hash.slice(1)).get('k');let row=await rpcCloud('noel_get_gift',{p_id:id});if(!row?.body)throw Error('礼物已过期或不存在');meta=giftImageMeta(await openCloud(row.body,key));if(job!==giftImageJob)return;giftImageCache={url,meta}}if(job!==giftImageJob)return;$('shareImagePhotoLabel').hidden=!meta.firstPhoto;let cv=await makeGiftShareCanvas(meta,url,$('shareImagePhoto').checked);let blob=await new Promise(r=>cv.toBlob(r,'image/png'));if(job!==giftImageJob)return;if(!blob)throw Error('图片生成失败');if(giftImageObjectURL)URL.revokeObjectURL(giftImageObjectURL);giftImageBlob=blob;giftImageObjectURL=URL.createObjectURL(blob);$('shareImagePreview').src=isWeChat?cv.toDataURL('image/png'):giftImageObjectURL;$('shareImagePreview').hidden=false;let f=new File([blob],'NOEL-专属礼物.png',{type:'image/png'});let can=false;try{can=!!navigator.canShare?.({files:[f]})&&typeof navigator.share==='function'}catch(_){}$('sendGiftImage').hidden=!can;$('saveGiftImage').hidden=isWeChat;$('shareImageNote').textContent='长按图片保存或发送给朋友。好友识别二维码后即可打开完整礼物（含照片、音乐）。请仅分享给信任的人。';$('shareImagePanel').scrollIntoView({block:'nearest'});}catch(e){if(job===giftImageJob)$('shareImageNote').textContent='图片生成失败：'+e.message}finally{if(job===giftImageJob)$('shareImage').disabled=false;}}
+$('shareImage').onclick=async()=>{if(cloudBusy)return;$('shareImagePhoto').checked=false;if(!cloudResult){if(!cloudReady()||location.protocol!=='https:'){$('shareFeedback').textContent='请打开已部署的 HTTPS 网站并完成云端配置后再生成礼物图片。';return}await $('cloudSend').onclick();}if(cloudResult)await openGiftImage()};$('shareImagePhoto').onchange=openGiftImage;
+$('sendGiftImage').onclick=async()=>{if(!giftImageBlob)return;try{await navigator.share({files:[new File([giftImageBlob],'NOEL-专属礼物.png',{type:'image/png'})]})}catch(e){if(e.name!=='AbortError')$('shareImageNote').textContent='系统分享不可用，请长按图片保存或发送。'}};
+$('saveGiftImage').onclick=()=>{if(!giftImageObjectURL)return;let a=document.createElement('a');a.href=giftImageObjectURL;a.download='NOEL-专属礼物.png';a.click()};
+
 sourceSnapshot=captureSource();try{let embedded=$('giftData');if(embedded)applyGift(JSON.parse(embedded.textContent));if(!new URLSearchParams(location.search).has('g')&&new URLSearchParams(location.search).has('gift'))applyGift(JSON.parse(new URLSearchParams(location.search).get('gift')));else if(location.hash.startsWith('#gift='))applyGift(JSON.parse(decodeURIComponent(location.hash.slice(6))))}catch(e){status('专属礼物参数无法读取')}
 
 
